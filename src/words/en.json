@@ -1,0 +1,151 @@
+{
+  "site": {
+    "name": "Matinee",
+    "description": "Films and series to browse, keep and pick up where you left off.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "bookmarked": "Bookmarked"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email address",
+    "password": "Password",
+    "login": {
+      "title": "Login",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "Don’t have an account?",
+      "submit": "Login to your account"
+    },
+    "signUp": {
+      "title": "Sign Up",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create an account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    },
+    "repeat": "Repeat Password"
+  },
+  "errors": {
+    "required": "Can’t be empty",
+    "email": "Not a valid address",
+    "long": "That’s too long.",
+    "shortPassword": "8 characters or more",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "repeat": "They don’t match"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "nav-home": "Home",
+    "nav-movies": "Movies",
+    "nav-series": "TV Series",
+    "nav-bookmark": "Bookmarked",
+    "kept": "Bookmarked, nothing yet | Bookmarked, one title | Bookmarked, {count} titles"
+  },
+  "home": {
+    "title": "Films and series",
+    "trending": "Trending",
+    "recommended": "Recommended for you",
+    "continue": "Continue watching"
+  },
+  "kinds": {
+    "movie": "Movie",
+    "series": "TV Series"
+  },
+  "genres": {
+    "adventure": "Adventure",
+    "comedy": "Comedy",
+    "documentary": "Documentary",
+    "drama": "Drama",
+    "nature": "Nature",
+    "space": "Space"
+  },
+  "search": {
+    "all": "Search for movies or TV series",
+    "movies": "Search for movies",
+    "series": "Search for TV series",
+    "kept": "Search for bookmarked shows",
+    "found": "Found nothing for ‘{query}’ | Found one result for ‘{query}’ | Found {count} results for ‘{query}’",
+    "busy": "Searching"
+  },
+  "bookmark": {
+    "keep": "Bookmark {name}",
+    "movies": "Bookmarked Movies",
+    "series": "Bookmarked TV Series",
+    "none": "Nothing bookmarked yet",
+    "noneText": "Press the ribbon on any picture and it waits for you here. You don’t need an account."
+  },
+  "title": {
+    "genre": "Genre",
+    "length": "Length",
+    "minutes": "No time at all | One minute | {count} minutes",
+    "episodes": "No episodes | One episode | {count} episodes",
+    "all": "Episodes",
+    "alike": "More like this"
+  },
+  "stars": {
+    "yours": "Your rating",
+    "give": "None | One star | {count} stars",
+    "everyone": "Everyone says",
+    "average": "{average} from nobody | {average} from one person | {average} from {count} people"
+  },
+  "watch": {
+    "play": "Play",
+    "playName": "Play {name}",
+    "pause": "Pause",
+    "resume": "Resume from {at}",
+    "stopped": "Stopped at {at}",
+    "forget": "Forget where I was",
+    "forgotten": "Forgotten. It starts from the beginning.",
+    "back": "Back to the title",
+    "episode": "Episode {number}: {name}",
+    "end": "The end",
+    "next": "Next episode",
+    "place": "Where you are",
+    "of": "{at} of {length}",
+    "rewind": "Back ten seconds",
+    "forward": "Forward ten seconds",
+    "full": "Full screen"
+  },
+  "footer": {
+    "sample": "A sample service: none of these films exist. Play shows a still that moves."
+  }
+}
