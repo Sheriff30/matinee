@@ -2,7 +2,7 @@
 
 Films and series to browse, keep, rate and pick up where you left off.
 
-**Live:** https://LIVE
+**Live:** https://matinee-phi.vercel.app
 
 ## What it does
 
